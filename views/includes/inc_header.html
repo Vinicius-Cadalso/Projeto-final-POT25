@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header</title>
+</head>
+
+<body>
+    <header>
+        <div class="conteudo-navbar">
+            <img class="logo" src="/projeto-final-pot/assets/images/logo.png" alt="logo do site">
+            <div class="navbar">
+                <ul class="itens-nav">
+                    <li><a href="#">home</a></li>
+                    <li><a href="#">post detail</a></li>
+                    <li><a href="#">pages</a></li>
+                    <li><a href="#">projects</a></li>
+                    <li><a href="#">shortcodes</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+</body>
+
+<style>
+    header {
+        background-color: black;
+        margin: auto;
+        width: 100%;
+        height: 78px;
+        margin-bottom: 15px;
+    }
+
+    .navbar {
+        height: fit-content;
+        max-width: 1146px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    ul.itens-nav {
+        display: flex;
+        justify-content: flex-end;
+        gap: 16px;
+        margin: 0;
+    }
+
+    .conteudo-navbar {
+        max-width: 1146px;
+        margin: 0 auto;
+        height: 77px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .itens-nav li {
+        list-style: none;
+        font-size: 12px;
+        line-height: 18px;
+        font-family: 'roboto', sans-serif;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        display: inline-block;
+    }
+
+    .itens-nav li a {
+        color: #ffffff;
+        text-decoration: none;
+        padding: 0 8px;
+        transition: color 0.2s;
+    }
+
+    .itens-nav li:first-child a {
+        color: #C19B76;
+    }
+
+    .itens-nav li a:hover {
+        color: #C19B76;
+    }
+
+    .logo {
+        width: 135.25px;
+        height: 30px;
+    }
+</style>
+
+</html>

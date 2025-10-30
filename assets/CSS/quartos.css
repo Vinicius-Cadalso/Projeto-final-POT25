@@ -1,0 +1,103 @@
+:root {
+   --primary: #262423;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f6f6;
+    margin: 0;
+    width: 1920px;
+    height: 1080px;
+    box-sizing: border-box;
+    overflow-x: auto;
+}
+
+.titulo {
+    margin: 40px auto 20px auto;
+    text-align: center;
+    width: 900px;
+}
+
+.titulo h2 {
+    font-family: "DM Serif Text", serif;
+    color: var(--primary);
+    font-size: 31px;
+    margin: 0 0 14px;
+    display: flex;
+    justify-content: center;
+}
+
+#btnovo {
+text-align: center;
+    margin: auto;
+    width: 900px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.novo-quarto-btn {
+    background-color: var(--primary);
+    color: #fff;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    width: 100px;
+    height: 15px;
+}
+
+table {
+    width: 900px;
+    max-width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin: 0 auto;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+    margin-bottom: 100px;
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+    font-size: 15px;
+}
+
+th {
+    background-color: #eaeaea;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:nth-child(odd) {
+    background-color: #fff;
+}
+
+.editar-btn, .excluir-btn {
+    padding: 5px 10px;
+    font-size: 14px;
+    border-radius: 3px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.editar-btn {
+    background: var(--primary);
+    color: #fff;
+    border-color: rgba(0, 0, 0, 0.06);
+}
+
+.excluir-btn {
+    background: #e5e7eb;
+    color: #444;
+    border-color: rgba(0, 0, 0, 0.08);
+}
